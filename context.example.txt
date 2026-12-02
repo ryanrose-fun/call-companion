@@ -1,0 +1,14 @@
+CALL CONTEXT — replace with your own information in context.txt
+
+Purpose: practise a technical discussion about software engineering.
+Preferred answer style: concise first-person explanations of what I would do and why.
+
+My verified experience:
+[Add only projects, responsibilities and technologies you can substantiate.]
+
+Discussion topics:
+[Add the role specification, meeting agenda or technical topics.]
+
+Unknowns:
+Do not invent experience, employers, qualifications or project results.
+Use hypothetical approaches when no relevant experience is supplied.

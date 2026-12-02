@@ -1,0 +1,17 @@
+.venv/
+vendor/
+models/
+__pycache__/
+*.pyc
+context.txt
+*.log
+*.wav
+*-result.json
+*-test.png
+verified-*.png
+provisional-*.png
+.env
+.env.*
+!.env.example
+dist/
+build/
